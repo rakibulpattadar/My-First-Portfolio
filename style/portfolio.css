@@ -16,6 +16,7 @@
 .section-heading{
   max-width: 827px;
   text-align: center;
+  margin: 0 auto;
 
 }
 .section-heading h2{
@@ -131,4 +132,39 @@ nav{
 .about-info .info-card h4 {
   font-size: 20px;
  
+}
+#skils{
+  padding-top: 130px;
+  
+}
+#skils .skils-container{
+  width: 71%;
+  max-width: 1140px;
+  margin: 0 auto;
+}
+#skils .skils-container .skils-box{
+  display: flex;
+  gap: 30px;
+}
+.skils-box .skils-card {
+    padding: 30px;
+    max-width: 267px;
+    box-shadow: 0px 6px 50px 0px #00000027
+    
+}
+
+.skils-card img{
+  max-width: 44px;
+  margin-bottom: 30px;
+}
+.skils-card h3{
+  font-size: 20px;
+  color: #181818;
+  margin-bottom: 20px;
+}
+.skils-card p{
+    font-size: 16px;
+    line-height: 28px;
+    color: #757575;
+   
 }
